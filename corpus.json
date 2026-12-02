@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/baja-california/acts",
+ "path": "mexico/baja-california/acts",
+ "acts": 165,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Baja California",
+ "code": "MX-BCN",
+ "language": "es",
+ "coverage": "165 acts, 1322 dated versions from 1953-08-16 to 2026-10-24",
+ "history": "in-force",
+ "history_from": "1953-08-16",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
